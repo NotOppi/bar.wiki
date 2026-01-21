@@ -15,7 +15,7 @@
 ## 1. Creación del Repositorio en GitHub (Punto 1)
 
 ### README.md
-- [X] Título del proyecto presente
+- [ ] Título del proyecto presente
 - [ ] Descripción clara del proyecto
 - [ ] Tecnologías utilizadas especificadas
 - [ ] Características principales documentadas
